@@ -156,7 +156,7 @@
     const counts = report.findings.reduce((acc, item) => { acc[item.level] = (acc[item.level] || 0) + 1; return acc; }, {});
     $('score-value').textContent = String(report.score);
     $('score-gauge').style.setProperty('--score', String(report.score));
-    $('score-gauge').style.setProperty('--gauge-color', report.score >= 80 ? '#34d399' : report.score >= 55 ? '#fbbf24' : '#f87171');
+    $('score-gauge').style.setProperty('--gauge-color', report.score >= 80 ? '#34d399' : report.score >= 55 ? '#AA85B1' : '#f87171');
     $('score-label').textContent = report.score >= 80 ? 'Catálogo consistente' : report.score >= 55 ? 'Catálogo precisa de revisêo' : 'Catálogo ainda nêo está pronto';
     $('score-summary').textContent = `${report.toolCount} tool(s), ${counts.fail || 0} falha(s) e ${counts.warn || 0} atençêo(ões). Priorize as falhas antes de testar no navegador.`;
     $('count-pass').textContent = String(counts.pass || 0);

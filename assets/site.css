@@ -1,10 +1,10 @@
 :root {
-  --wm-amber: #facc15;
-  --wm-cyan: #38bdf8;
+  --wm-amber: #6c67bd;
+  --wm-cyan: #697B93;
   --wm-bg: #111827;
   --wm-panel: #1f2937;
   --wm-line: #374151;
-  --phase-accent: #fbbf24;
+  --phase-accent: #AA85B1;
   --phase-accent-rgb: 251, 191, 36;
 }
 .expert-hero::before {
@@ -26,7 +26,7 @@
   white-space: pre;
 }
 .toc-link.is-active {
-  color: #fbbf24;
+  color: #AA85B1;
   border-color: #3b82f6;
   background: rgba(16, 185, 129, .08);
 }
@@ -39,10 +39,10 @@
   resize: vertical;
   tab-size: 2;
 }
-.finding-card[data-level="pass"] { border-left: 3px solid #fbbf24; }
-.finding-card[data-level="warn"] { border-left: 3px solid #fbbf24; }
+.finding-card[data-level="pass"] { border-left: 3px solid #AA85B1; }
+.finding-card[data-level="warn"] { border-left: 3px solid #AA85B1; }
 .finding-card[data-level="fail"] { border-left: 3px solid #f87171; }
-.finding-card[data-level="info"] { border-left: 3px solid #38bdf8; }
+.finding-card[data-level="info"] { border-left: 3px solid #697B93; }
 .phase-chip[aria-current="page"] {
   color: var(--phase-accent);
   background: rgba(var(--phase-accent-rgb), .12);
@@ -108,7 +108,7 @@ body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
   top: 3rem;
   bottom: 3rem;
   width: 1px;
-  background: linear-gradient(#fbbf24, #fbbf24, #fbbf24, #fbbf24);
+  background: linear-gradient(#AA85B1, #AA85B1, #AA85B1, #AA85B1);
   opacity: .5;
 }
 .phase-node { position: relative; z-index: 1; }
@@ -133,8 +133,8 @@ body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
   background: #4b5563;
 }
 .terminal-dots span:first-child { background: #f87171; }
-.terminal-dots span:nth-child(2) { background: #facc15; }
-.terminal-dots span:nth-child(3) { background: #fbbf24; }
+.terminal-dots span:nth-child(2) { background: #6c67bd; }
+.terminal-dots span:nth-child(3) { background: #AA85B1; }
 .scan-line {
   position: absolute;
   left: 0;
@@ -147,13 +147,13 @@ body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
 @keyframes scan { 0%, 100% { top: 18%; opacity: .15; } 52% { top: 82%; opacity: .9; } }
 .result-enter { animation: result-in .45s cubic-bezier(.22, 1, .36, 1) both; }
 @keyframes result-in { from { opacity: 0; transform: translateY(10px); filter: blur(4px); } }
-.finding-pass { --finding: #fbbf24; }
-.finding-warning { --finding: #fbbf24; }
+.finding-pass { --finding: #AA85B1; }
+.finding-warning { --finding: #AA85B1; }
 .finding-fail { --finding: #f87171; }
-.finding-info { --finding: #38bdf8; }
+.finding-info { --finding: #697B93; }
 .finding-mark { background: var(--finding); }
 .score-gauge {
-  background: conic-gradient(var(--gauge-color, #38bdf8) calc(var(--score, 0) * 1%), #263244 0);
+  background: conic-gradient(var(--gauge-color, #697B93) calc(var(--score, 0) * 1%), #263244 0);
 }
 .score-gauge::after {
   content: "";
@@ -165,7 +165,7 @@ body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
 .dark .border-dark-600 { border-color: #374151; }
 .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 html:not(.dark) body { background-color: #f8fafc; }
-html:not(.dark) { --phase-accent: #92400e; --phase-accent-rgb: 146, 64, 14; }
+html:not(.dark) { --phase-accent: #6C67BD; --phase-accent-rgb: 146, 64, 14; }
 html:not(.dark) .bg-dark-900 { background-color: #fff; }
 html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
 html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
@@ -179,9 +179,9 @@ html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
 html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 html:not(.dark) .text-primary,
-html:not(.dark) .text-yellow-400 { color: #854d0e; }
-html:not(.dark) .text-sky-400 { color: #0369a1; }
-html:not(.dark) .text-amber-400 { color: #92400e; }
+html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+html:not(.dark) .text-sky-400 { color: #697B93; }
+html:not(.dark) .text-amber-400 { color: #6C67BD; }
 html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,.95); }
 html:not(.dark) .hero-shell::before { background: #f8fafc; }
 html:not(.dark) .code-shell { background:#f8fafc; color:#1e40af; border-color:#d1d5db; }
