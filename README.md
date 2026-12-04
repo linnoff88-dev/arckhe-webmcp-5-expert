@@ -69,7 +69,7 @@ Código sob licença MIT. Conteúdo educacional © ARCKHÉ AI.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/cursos/250-formacao-webmcp-5-expert/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-5-expert/)
 <!-- /arckhe-backlink:v1 -->
